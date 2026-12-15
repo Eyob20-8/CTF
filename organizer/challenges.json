@@ -1,0 +1,41 @@
+[
+  {
+    "name": "OSINT-01: The Disappearance of Dani",
+    "category": "OSINT",
+    "description": "A young cybersecurity enthusiast named Dani has mysteriously disappeared from the internet.\n\nBefore disappearing, Dani uploaded the attached photograph showing Bole International\nAirport, with an airplane flying in the background.\n\nThe photograph might look ordinary, but on December 8 Dani left a strange clue:\n\n> \"The answer is hidden in the picture. Don't just look at what you see; sometimes, the\n> filename tells a bigger story.\"\n\nDani had been investigating a series of suspicious online activities and believed that\nsomeone was hiding important information behind seemingly ordinary digital content.\nBefore going offline, Dani mentioned that the photograph was not uploaded by accident.\n\nYour mission is to examine the photograph carefully, follow the clues, and uncover the\ndigital trail Dani left behind. Can you discover where the clues lead and find out what\nhappened to Dani?\n\nFlag format: CSEC{...}",
+    "value": 400,
+    "type": "standard",
+    "flags": [
+      {
+        "type": "static",
+        "data": "case_insensitive",
+        "content": "CSEC{D4n1_1s_f0un6_in_jup1t3r_h0t31}"
+      }
+    ],
+    "hints": [
+      {
+        "content": "The picture is not the only thing that tells a story. Check the filename and the metadata.",
+        "cost": 10
+      },
+      {
+        "content": "The metadata holds a hash. Identify its type, then crack only the hash with a wordlist.",
+        "cost": 20
+      },
+      {
+        "content": "The cracked word is a directory on a website. The filename tells you whose website (GitHub Pages).",
+        "cost": 30
+      },
+      {
+        "content": "Web crawlers read a special file first. Visit an allowed path; forbidden paths are decoys.",
+        "cost": 40
+      },
+      {
+        "content": "Only one note hides the flag. It uses a classic letter-shifting cipher, and Dani posted his message on the 8th.",
+        "cost": 50
+      }
+    ],
+    "files": [
+      "ethiopia-kazanchis88_bole-sky.jpg"
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+name: "OSINT-01: The Disappearance of Dani"
+author: "organizer"
+category: OSINT
+description: |
+  A young cybersecurity enthusiast named Dani has mysteriously disappeared from the internet.
+
+  Before disappearing, Dani uploaded the attached photograph showing Bole International
+  Airport, with an airplane flying in the background.
+
+  The photograph might look ordinary, but on December 8 Dani left a strange clue:
+
+  > "The answer is hidden in the picture. Don't just look at what you see; sometimes, the
+  > filename tells a bigger story."
+
+  Dani had been investigating a series of suspicious online activities and believed that
+  someone was hiding important information behind seemingly ordinary digital content.
+  Before going offline, Dani mentioned that the photograph was not uploaded by accident.
+
+  Your mission is to examine the photograph carefully, follow the clues, and uncover the
+  digital trail Dani left behind. Can you discover where the clues lead and find out what
+  happened to Dani?
+
+  Flag format: CSEC{...}
+value: 400
+type: standard
+state: visible
+
+flags:
+  - type: static
+    content: "CSEC{D4n1_1s_f0un6_in_jup1t3r_h0t31}"
+    data: case_insensitive
+
+hints:
+  - content: "The picture is not the only thing that tells a story. Check the filename and the metadata."
+    cost: 10
+  - content: "The metadata holds a hash. Identify its type, then crack only the hash with a wordlist."
+    cost: 20
+  - content: "The cracked word is a directory on a website. The filename tells you whose website (GitHub Pages)."
+    cost: 30
+  - content: "Web crawlers read a special file first. Visit an allowed path; forbidden paths are decoys."
+    cost: 40
+  - content: "Only one note hides the flag. It uses a classic letter-shifting cipher, and Dani posted his message on the 8th."
+    cost: 50
+
+files:
+  - dist/ethiopia-kazanchis88_bole-sky.jpg
+
+version: "0.2"

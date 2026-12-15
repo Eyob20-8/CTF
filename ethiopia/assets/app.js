@@ -1,0 +1,2 @@
+var c=document.getElementById('clock');function t(){if(c)c.textContent='ADD '+new Date(Date.now()+new Date().getTimezoneOffset()*6e4+108e5).toTimeString().slice(0,8)+' EAT'}t();setInterval(t,1e3);
+var b=document.getElementById('theme');if(b)b.onclick=function(){document.body.classList.toggle('light');b.textContent=document.body.classList.contains('light')?'Dark':'Light'}
