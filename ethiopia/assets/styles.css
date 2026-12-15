@@ -14,3 +14,6 @@ a.card:hover{border-color:var(--ac)}.card h3{margin:.2em 0}.tag{font:.72rem ui-m
 .mail{border-left:3px solid var(--ac)}.mail small{color:var(--mut);font-family:ui-monospace,monospace}
 pre{white-space:pre-wrap;background:var(--card);border:1px solid var(--ln);padding:16px;border-radius:12px;overflow:auto;color:var(--ac)}
 img{max-width:100%;border-radius:10px}footer{padding:24px;text-align:center;color:var(--mut);font:.8rem ui-monospace,monospace;border-top:1px solid var(--ln)}
+.login{max-width:420px;margin:6vh auto}label{display:block;margin:14px 0 4px;font:.8rem ui-monospace,monospace;color:var(--mut)}
+input{width:100%;padding:12px;border-radius:8px;border:1px solid var(--ln);background:var(--bg);color:var(--ink);font:inherit}
+.btn{width:100%;margin-top:20px;padding:12px;background:var(--ac);color:#0b1420;font-weight:700;border:0;border-radius:8px}.err{color:#ff7b72;display:none;margin:12px 0 0}
